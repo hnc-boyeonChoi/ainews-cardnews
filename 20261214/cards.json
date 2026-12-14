@@ -1,0 +1,359 @@
+{
+  "period": "2026. 12. 07 ~ 12. 13",
+  "img_dir": "../../attachments/20261214",
+  "cover": {
+    "title": "AI 주간 뉴스",
+    "subtitle": "이번 주 AI 소식 10가지",
+    "special": "특집 · 개인 AI 비서 5종 비교",
+    "summary": "오픈AI가 GPT-6.3 Astra로 1위를 되찾았고, 구글은 나노 바나나 3를 내놨습니다. 한국에서는 Claude Duet·Muse가 출시되며 AI 비서 경쟁이 시작됐습니다."
+  },
+  "news": [
+    {
+      "tag": "모델",
+      "title": "GPT-6.3 Astra 출시: 오픈AI, 종합 1위 탈환",
+      "img": "Dg0m3DAlx--_1.jpg",
+      "points": [
+        [
+          "출시",
+          "12월 11일 공개. ChatGPT·Codex 유료 사용자부터 사용 가능"
+        ],
+        [
+          "성능",
+          "주요 성능 시험 9개 중 7개 1위. 가격은 그대로, 사용량은 3배"
+        ],
+        [
+          "활용",
+          "하루 만에 송도·제주·부산 3D 렌더링, 12시간 만에 3D 게임까지"
+        ]
+      ],
+      "conclusion": "오픈AI가 한 달 만에 1위를 되찾았습니다. 이제 AI 실력은 '코드로 3D 세계를 얼마나 잘 만드나'로도 비교됩니다.",
+      "links": [
+        [
+          "공식 발표",
+          "https://openai.com/index/introducing-gpt-6-3-astra/"
+        ],
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/Dg0m3DAlx--"
+        ]
+      ]
+    },
+    {
+      "tag": "모델",
+      "title": "구글 나노 바나나 3: '고쳐 가는' 이미지 모델",
+      "img": "Dgsh1ZDjQ4G_1.jpg",
+      "points": [
+        [
+          "기능",
+          "사진 속 물건 하나만 골라 바꾸고, 배경·인물·글자 층으로 나눠 편집"
+        ],
+        [
+          "만화",
+          "Gemini 노트 앱에서 메모·자료를 여러 컷 만화로 변환"
+        ],
+        [
+          "활용",
+          "일러스트 한 장을 버튜버 캐릭터로, 사진 한 장을 3D 공간으로"
+        ]
+      ],
+      "conclusion": "포토샵으로 하던 누끼 따기와 레이어 나누기를 이제 AI가 대신합니다.",
+      "links": [
+        [
+          "구글 블로그",
+          "https://blog.google/intl/ko-kr/company-news/technology/nano-banana-3-kr/"
+        ],
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/Dgsh1ZDjQ4G"
+        ]
+      ]
+    },
+    {
+      "tag": "모델",
+      "title": "앤트로픽 차세대 모델 신호: Opus 5.6(추정)과 Model 7",
+      "img": "DgtPgrCDRRz_1.jpg",
+      "points": [
+        [
+          "Opus 5.6?",
+          "프롬프트 한 번에 3D 애니메이션을 만든 영상 확산 (미확인)"
+        ],
+        [
+          "Model 7",
+          "공개 최고 모델(Fable 5.2)보다 뛰어난 내부 모델, 출시는 안 하기로"
+        ],
+        [
+          "2028 전망",
+          "2028년 말 AI가 대부분 분야 최고 전문가를 넘을 가능성 절반 이상"
+        ]
+      ],
+      "conclusion": "우리가 쓰는 AI는 회사 안의 AI보다 한참 뒤의 버전입니다.",
+      "links": [
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/DgtPgrCDRRz"
+        ]
+      ]
+    },
+    {
+      "tag": "도구",
+      "title": "Pixelcore: 코드만으로 픽셀 아트를 그리는 스킬",
+      "img": "DgoTqqvj5gN_1.jpg",
+      "points": [
+        [
+          "무엇",
+          "그림 생성 AI 없이 코드만으로 레트로 픽셀 그림을 그리는 에이전트 스킬"
+        ],
+        [
+          "기능",
+          "정지 그림부터 애니메이션, 간단한 게임까지"
+        ],
+        [
+          "설치",
+          "npx skills add xikhar/pixelcore"
+        ]
+      ],
+      "conclusion": "이번 주 가장 반응이 컸던 소식. 그림 실력 없이도 게임 그래픽을 만들 수 있습니다.",
+      "links": [
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/DgoTqqvj5gN"
+        ]
+      ]
+    },
+    {
+      "tag": "도구",
+      "title": "Game-Anything: 배우고 싶은 지식을 게임으로",
+      "img": "Dgo80KJkqp1_1.jpg",
+      "points": [
+        [
+          "무엇",
+          "주제를 넣으면 그 주제를 익히는 게임을 만드는 무료 도구 (홍콩대)"
+        ],
+        [
+          "예시",
+          "금융 → 가상 주식 투자 게임, 법률 → 모의 재판 게임"
+        ],
+        [
+          "방식",
+          "규칙·미션·피드백까지 학습 내용에 맞춰 자동 설계"
+        ]
+      ],
+      "conclusion": "사내 교육 자료를 게임으로 만들어 보는 데도 쓸 수 있습니다.",
+      "links": [
+        [
+          "GitHub",
+          "https://github.com/HKUDS/Game-Anything"
+        ],
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/Dgo80KJkqp1"
+        ]
+      ]
+    },
+    {
+      "tag": "과학",
+      "title": "AI가 과학을 한다: 왜행성·단백질·수학",
+      "img": "Dgtf-p2mFxs_1.jpg",
+      "points": [
+        [
+          "천문",
+          "\"제9행성을 찾아 줘\" 한 줄에 Claude가 왜행성 후보 발견"
+        ],
+        [
+          "생명과학",
+          "GPT-6.2, 몇 주 걸리던 단백질 분석을 3시간 반에"
+        ],
+        [
+          "수학",
+          "앤트로픽·오픈AI 모두 수학 난제 해법 발표 (학계 검증 전)"
+        ]
+      ],
+      "conclusion": "AI가 연구를 돕는 수준을 넘어, 짧은 지시만으로 연구 전체를 해내기 시작했습니다.",
+      "links": [
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/Dgtf-p2mFxs"
+        ]
+      ]
+    },
+    {
+      "tag": "과학",
+      "title": "메타, 뇌 활동으로 본 영상·소리·대사를 복원",
+      "img": "DgymniOjImM_1.jpg",
+      "points": [
+        [
+          "복원",
+          "MRI 뇌 활동만으로 본 장면·소리·대사를 30초 분량으로 되살림"
+        ],
+        [
+          "모델",
+          "뇌 측정 장비 5종을 하나로 읽는 AI도 무료 공개"
+        ],
+        [
+          "한계",
+          "생각·기억을 읽는 건 아님"
+        ]
+      ],
+      "conclusion": "뇌 신호 해독이 글자 수준에서 영상과 소리 수준으로 넘어갔습니다.",
+      "links": [
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/DgymniOjImM"
+        ]
+      ]
+    },
+    {
+      "tag": "인사이트",
+      "title": "앤트로픽 49만 명 인터뷰: \"나는 나아졌고, 옆 사람은 나빠졌다\"",
+      "img": "DgytsJJE-uA_1.jpg",
+      "points": [
+        [
+          "조사",
+          "Claude가 180개국 49만 명 직접 인터뷰 (한국 1.6만 명)"
+        ],
+        [
+          "돈",
+          "내 형편은 나아졌다 76%, 주변은 손해 봤다 82%"
+        ],
+        [
+          "의존",
+          "21만 명이 묻지 않았는데도 \"AI에 너무 기댄다\""
+        ]
+      ],
+      "conclusion": "AI의 이득은 쓰는 사람이 바로 느끼고, 손해는 '뽑히지 않은 신입'에게 조용히 돌아갑니다.",
+      "links": [
+        [
+          "보고서",
+          "https://anthropic.com/research/your-thoughts-on-ai"
+        ],
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/DgytsJJE-uA"
+        ]
+      ]
+    },
+    {
+      "tag": "인사이트",
+      "title": "애디 오스마니의 AI 시대 글쓰기 원칙",
+      "img": "DgtPplFiCyF_1.jpg",
+      "points": [
+        [
+          "주장",
+          "\"프롬프트만 넣어 만든 글은 다른 사람이 쓴 글이나 다름없다\""
+        ],
+        [
+          "이유",
+          "문장 다듬기는 AI가 1분이면 하지만, 내 경험·숫자·입장은 못 만듦"
+        ],
+        [
+          "방법",
+          "문단 점검법과 AI 글쓰기 도구 사용 요령도 공개"
+        ]
+      ],
+      "conclusion": "글의 가치는 직접 겪고 확인한 내용에서 나옵니다.",
+      "links": [
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/DgtPplFiCyF"
+        ]
+      ]
+    },
+    {
+      "tag": "인사이트",
+      "title": "\"다시 확인해\"라고 쓰면 비용 23%↑",
+      "img": "Dgta7-jjjsq_1.jpg",
+      "points": [
+        [
+          "실험",
+          "\"다시 확인해\" 한 줄에 비용 23% 증가, 정확도는 그대로"
+        ],
+        [
+          "Claude Code",
+          "기본 지시문을 80% 넘게 지워도 성능 유지"
+        ],
+        [
+          "원인",
+          "예전 AI용 지시가 똑똑해진 AI에게는 방해"
+        ]
+      ],
+      "conclusion": "새 AI에게는 지시를 줄이는 쪽이 더 싸고 성능도 같습니다.",
+      "links": [
+        [
+          "Threads 요약",
+          "https://www.threads.com/@choi.openai/post/Dgta7-jjjsq"
+        ]
+      ]
+    }
+  ],
+  "special": {
+    "title": "특집: 개인 AI 비서 5종 비교",
+    "rows": [
+      [
+        "logo_duet.png",
+        "Claude Duet",
+        "앤트로픽 · 12/10 출시",
+        "업무: 메일·캘린더·슬랙을 살피다 먼저 연락"
+      ],
+      [
+        "logo_dots.png",
+        "Dots",
+        "오픈AI · 12/3 출시",
+        "생활비: 싼 요금제 찾기, 차액 환급, 장바구니"
+      ],
+      [
+        "logo_muse.png",
+        "Muse",
+        "메타 · 12/10 출시",
+        "인스타그램: 맛집 코스, DM 답장 초안 (무료)"
+      ],
+      [
+        "logo_pickle.png",
+        "피클",
+        "국내 서비스 중",
+        "전화 대행: 식당 예약, 상담원 통화"
+      ],
+      [
+        "logo_grok.png",
+        "Grok Bot",
+        "xAI · 국내 출시 전",
+        "팀 업무: Team Bot, 회의 참석, 전화"
+      ]
+    ],
+    "conclusion": "국내에서는 성능만큼 '어디와 손잡았는지'가 중요해졌습니다.",
+    "links": [
+      [
+        "Threads 요약",
+        "https://www.threads.com/@choi.openai/post/Dgyf5gdEwBj"
+      ]
+    ]
+  },
+  "more": {
+    "title": "그 밖의 소식",
+    "items": [
+      [
+        "업스테이지 Solar Mini 4.5",
+        "국내 AI 모델 중 성능 1위"
+      ],
+      [
+        "음성 인식 AI 두 종",
+        "Cohere Transcribe 2.0(무료 1위) · Gemini Transcribe 1"
+      ],
+      [
+        "오픈AI 학습 사이트 한국어",
+        "learn.chatgpt.com/ko-KR"
+      ],
+      [
+        "Monid Free Social API",
+        "Reddit·TikTok·YouTube 데이터를 무료로"
+      ],
+      [
+        "Solvai",
+        "AI 에이전트 6개가 8층 건물 설비를 4시간 반 만에 설계"
+      ],
+      [
+        "Angelo 2.3 · 구글 Anneal",
+        "Blender 최대 1,913배 가속 · AI 코드 수학적 검증"
+      ]
+    ]
+  }
+}
